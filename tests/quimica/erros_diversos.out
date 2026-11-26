@@ -1,0 +1,104 @@
+$ quimica erros_diversos.txt
+Arquivo: erros_diversos.txt
+linha 2: Xy2O
+  Erro léxico na coluna 1: elemento químico desconhecido 'Xy'.
+  Dica: o símbolo tem uma maiúscula seguida de no máximo uma minúscula, como Na, Cl e Fe.
+    2 | Xy2O
+      | ^~
+linha 3: h2o
+  Erro léxico na coluna 1: 'h' não é um símbolo de elemento.
+  Dica: os símbolos começam com letra maiúscula: 'H'.
+    3 | h2o
+      | ^
+linha 4: H2 O2 -> H2O2
+  Erro léxico na coluna 4: espaço no meio de uma fórmula.
+  Dica: para separar compostos use '+'; dentro da fórmula os símbolos vêm juntos, como em H2O2.
+    4 | H2 O2 -> H2O2
+      |    ^
+linha 5: H0
+  Erro léxico na coluna 2: número '0' inválido.
+  Dica: índices e coeficientes são inteiros positivos, sem zeros à esquerda.
+    5 | H0
+      |  ^
+linha 6: 2H2 + O2 = 2H2O
+  Erro léxico na coluna 10: '=' não separa reagentes de produtos.
+  Dica: use a seta '->' (ou '<->' para reações reversíveis).
+    6 | 2H2 + O2 = 2H2O
+      |          ^
+linha 7: H2 -> H2O -> O2
+  Erro sintático na coluna 11: token inesperado: seta '->'.
+  Dica: a equação tem mais de uma seta.
+    7 | H2 -> H2O -> O2
+      |           ^~
+linha 8: -> H2O
+  Erro sintático na coluna 1: token inesperado: seta '->'.
+  Dica: faltam os reagentes antes da seta.
+    8 | -> H2O
+      | ^~
+linha 9: H2 + O2 ->
+  Erro sintático na coluna 11: token inesperado: fim da linha.
+  Dica: faltam os produtos depois da seta.
+    9 | H2 + O2 ->
+      |           ^
+linha 10: 2H2 + O2
+  Erro sintático na coluna 9: token inesperado: fim da linha.
+  Dica: falta a seta '->' entre os reagentes e os produtos.
+    10 | 2H2 + O2
+       |         ^
+linha 11: Ca(OH]2
+  Erro sintático na coluna 6: token inesperado: ']'.
+  Dica: o '(' aberto na coluna 3 deve ser fechado com ')'.
+    11 | Ca(OH]2
+       |      ^
+       |   ^ aberto aqui
+linha 12: Ca()2
+  Erro sintático na coluna 4: token inesperado: ')'.
+  Dica: grupo vazio: falta uma fórmula entre '(' e ')'.
+    12 | Ca()2
+       |    ^
+linha 13: Na^2 + Cl
+  Erro léxico na coluna 3: carga malformada '^2'.
+  Dica: escreva a carga como ^2-, ^3+, ^+ ou ^-.
+    13 | Na^2 + Cl
+       |   ^~
+linha 14: SO4 ^2-
+  Erro léxico na coluna 5: espaço antes da carga.
+  Dica: a carga vem colada à fórmula: SO4^2-.
+    14 | SO4 ^2-
+       |     ^~~
+linha 15: H2O 2
+  Erro sintático na coluna 5: token inesperado: número '2'.
+  Dica: número solto depois da fórmula: o índice vem colado ao elemento (H2O) e o coeficiente vem antes do composto (2H2O).
+    15 | H2O 2
+       |     ^
+linha 16: (2H)O
+  Erro sintático na coluna 2: token inesperado: número '2'.
+  Dica: número logo depois de '(': o índice vem depois do elemento ou do grupo, como em (OH)2.
+    16 | (2H)O
+       |  ^
+linha 17: + H2 -> H2
+  Erro sintático na coluna 1: token inesperado: '+'.
+  Dica: falta um composto antes de '+'.
+    17 | + H2 -> H2
+       | ^
+linha 18: CuSO4·
+  Erro sintático na coluna 7: token inesperado: fim da linha.
+  Dica: falta a outra parte do hidrato depois de '·', como em CuSO4·5H2O.
+    18 | CuSO4·
+       |       ^
+linha 19: NaCl(aq)Cl
+  Erro sintático na coluna 9: token inesperado: elemento 'Cl'.
+  Dica: o estado físico deve ser a última coisa do composto, como em NaCl(aq).
+    19 | NaCl(aq)Cl
+       |         ^~
+linha 20: 2
+  Erro sintático na coluna 2: token inesperado: fim da linha.
+  Dica: coeficiente sem fórmula.
+    20 | 2
+       |  ^
+linha 21: H2O$
+  Erro léxico na coluna 4: caractere inválido '$'.
+    21 | H2O$
+       |    ^
+Resumo: 0 linhas válidas, 20 com erro.
+[código de saída: 1]

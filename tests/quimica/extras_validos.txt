@@ -1,0 +1,35 @@
+# Recursos além do enunciado: íons, elétrons, estados físicos, hidratos,
+# setas alternativas e verificação de balanceamento.
+
+# Íons: a carga vem depois de ^
+SO4^2-
+NH4^+
+Fe^3+
+[Cu(NH3)4]^2+
+
+# Estados físicos e hidratos
+NaCl(aq)
+CuSO4·5H2O
+CuSO4.5H2O
+Na2CO3*10H2O
+
+# Setas: ->, →, <->, <=>, ⇌
+N2 + 3H2 <-> 2NH3
+CaCO3(s) → CaO(s) + CO2(g)
+2NO2 ⇌ N2O4
+
+# Semirreação com elétrons (carga também é conferida)
+Fe^3+ + e^- -> Fe^2+
+Cu^2+ + 2e^- -> Cu(s)
+
+# Sintaticamente corretas, mas não balanceadas
+H2 + O2 -> H2O
+Fe + O2 -> Fe2O3
+Zn + H^+ -> Zn^2+ + H2
+
+# Aninhamento profundo e grupos com índice
+Ca3(PO4)2
+(NH4)2[Pt(Cl)6]
+[Co(NH3)5(NO2)]Cl2
+C6H12O6 + 6O2 -> 6CO2 + 6H2O
+2 H2 + O2 -> 2 H2O

@@ -1,0 +1,5 @@
+# Exemplos de entradas inválidas do enunciado (desafio adicional, seção 3).
+H2O)
+Ca(OH2
+2H2 + -> H2O
+Na++Cl -> NaCl

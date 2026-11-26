@@ -1,0 +1,46 @@
+$ quimica extras_validos.txt
+Arquivo: extras_validos.txt
+linha 5: SO4^2-
+  íon válido: S: 1, O: 4 (5 átomos), carga -2
+linha 6: NH4^+
+  íon válido: N: 1, H: 4 (5 átomos), carga +1
+linha 7: Fe^3+
+  íon válido: Fe: 1 (1 átomo), carga +3
+linha 8: [Cu(NH3)4]^2+
+  íon válido: Cu: 1, N: 4, H: 12 (17 átomos), carga +2
+linha 11: NaCl(aq)
+  fórmula válida: Na: 1, Cl: 1 (2 átomos)
+linha 12: CuSO4·5H2O
+  fórmula válida: Cu: 1, S: 1, O: 9, H: 10 (21 átomos)
+linha 13: CuSO4.5H2O
+  fórmula válida: Cu: 1, S: 1, O: 9, H: 10 (21 átomos)
+linha 14: Na2CO3*10H2O
+  fórmula válida: Na: 2, C: 1, O: 13, H: 20 (36 átomos)
+linha 17: N2 + 3H2 <-> 2NH3
+  reação reversível válida: 2 reagentes → 1 produto; balanceada (N: 2, H: 6)
+linha 18: CaCO3(s) → CaO(s) + CO2(g)
+  reação válida: 1 reagente → 2 produtos; balanceada (Ca: 1, C: 1, O: 3)
+linha 19: 2NO2 ⇌ N2O4
+  reação reversível válida: 1 reagente → 1 produto; balanceada (N: 2, O: 4)
+linha 22: Fe^3+ + e^- -> Fe^2+
+  reação válida: 2 reagentes → 1 produto; balanceada (Fe: 1, carga +2)
+linha 23: Cu^2+ + 2e^- -> Cu(s)
+  reação válida: 2 reagentes → 1 produto; balanceada (Cu: 1)
+linha 26: H2 + O2 -> H2O
+  reação válida: 2 reagentes → 1 produto; NÃO balanceada (O: 2 → 1)
+linha 27: Fe + O2 -> Fe2O3
+  reação válida: 2 reagentes → 1 produto; NÃO balanceada (Fe: 1 → 2, O: 2 → 3)
+linha 28: Zn + H^+ -> Zn^2+ + H2
+  reação válida: 2 reagentes → 2 produtos; NÃO balanceada (H: 1 → 2, carga: +1 → +2)
+linha 31: Ca3(PO4)2
+  fórmula válida: Ca: 3, P: 2, O: 8 (13 átomos)
+linha 32: (NH4)2[Pt(Cl)6]
+  fórmula válida: N: 2, H: 8, Pt: 1, Cl: 6 (17 átomos)
+linha 33: [Co(NH3)5(NO2)]Cl2
+  fórmula válida: Co: 1, N: 6, H: 15, O: 2, Cl: 2 (26 átomos)
+linha 34: C6H12O6 + 6O2 -> 6CO2 + 6H2O
+  reação válida: 2 reagentes → 2 produtos; balanceada (C: 6, H: 12, O: 18)
+linha 35: 2 H2 + O2 -> 2 H2O
+  reação válida: 2 reagentes → 1 produto; balanceada (H: 4, O: 2)
+Resumo: 21 linhas válidas, 0 com erro.
+[código de saída: 0]

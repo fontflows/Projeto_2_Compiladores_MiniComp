@@ -1,0 +1,25 @@
+$ quimica enunciado_invalidos.txt
+Arquivo: enunciado_invalidos.txt
+linha 2: H2O)
+  Erro sintático na coluna 4: token inesperado: ')'.
+  Dica: ')' sem '(' correspondente.
+    2 | H2O)
+      |    ^
+linha 3: Ca(OH2
+  Erro sintático na coluna 7: token inesperado: fim da linha.
+  Dica: o '(' aberto na coluna 3 não foi fechado.
+    3 | Ca(OH2
+      |       ^
+      |   ^ aberto aqui
+linha 4: 2H2 + -> H2O
+  Erro sintático na coluna 7: token inesperado: seta '->'.
+  Dica: falta um composto entre '+' e a seta.
+    4 | 2H2 + -> H2O
+      |       ^~
+linha 5: Na++Cl -> NaCl
+  Erro sintático na coluna 4: token inesperado: '+'.
+  Dica: '+' repetido: falta um composto entre os dois '+'.
+    5 | Na++Cl -> NaCl
+      |    ^
+Resumo: 0 linhas válidas, 4 com erro.
+[código de saída: 1]

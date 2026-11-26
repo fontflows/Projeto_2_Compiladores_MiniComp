@@ -1,0 +1,21 @@
+# Erros léxicos e sintáticos variados; cada linha é independente.
+Xy2O
+h2o
+H2 O2 -> H2O2
+H0
+2H2 + O2 = 2H2O
+H2 -> H2O -> O2
+-> H2O
+H2 + O2 ->
+2H2 + O2
+Ca(OH]2
+Ca()2
+Na^2 + Cl
+SO4 ^2-
+H2O 2
+(2H)O
++ H2 -> H2
+CuSO4·
+NaCl(aq)Cl
+2
+H2O$

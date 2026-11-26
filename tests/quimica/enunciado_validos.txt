@@ -1,0 +1,20 @@
+# Exemplos de entradas válidas do enunciado (desafio adicional, seção 2).
+
+# Fórmulas químicas simples
+H2O
+CO2
+NaCl
+H2SO4
+
+# Fórmulas com agrupamentos
+Ca(OH)2
+Al2(SO4)3
+Mg(NO3)2
+
+# Equações químicas
+2H2 + O2 -> 2H2O
+CH4 + 2O2 -> CO2 + 2H2O
+2Na + Cl2 -> 2NaCl
+
+# Agrupamentos aninhados
+K4[Fe(CN)6]

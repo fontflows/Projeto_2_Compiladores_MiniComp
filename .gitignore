@@ -1,8 +1,8 @@
-build/
-minicomp
-minicomp.exe
-quimica
-quimica.exe
+/build/
+/minicomp
+/minicomp.exe
+/quimica
+/quimica.exe
 *.zip
 
 # Enunciado do trabalho (referência local, fora do repositório e do ZIP)
