@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<!--
+  MiniComp - Projeto Prático 2 de Compiladores
+  Integrantes:
+    Francisco Eduardo Fontenele Ramos Neto (15452569)
+    Guilherme Borges de Pádua Barbosa (15653045)
+    Vinicius Botte (15522900)
+  Fonte do relatorio.pdf (impresso com o navegador em modo headless).
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Relatório: MiniComp</title>
+<style>
+  :root {
+    --azul: #0b3d6b;
+    --azul-claro: #eaf0f7;
+    --linha: #c8d3df;
+    --texto: #1a1a1a;
+    --cinza: #5b6573;
+  }
+  @page { size: A4; margin: 15mm 18mm 15mm 18mm; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: Cambria, Georgia, "Times New Roman", serif; font-size: 10.5pt; line-height: 1.34; color: var(--texto); background: #fff; margin: 0; }
+
+  /* Capa */
+  .capa { height: 262mm; display: flex; flex-direction: column; align-items: center; text-align: center; page-break-after: always; break-after: page; }
+  .capa .instituicao { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--azul); line-height: 1.45; }
+  .capa .instituicao .usp { font-size: 15pt; font-weight: 700; letter-spacing: 1.5pt; }
+  .capa .instituicao .unidade { font-size: 11pt; }
+  .capa img { width: 42mm; margin: 12mm 0 0 0; }
+  .capa .meio { margin-top: auto; margin-bottom: auto; width: 100%; }
+  .capa .disciplina { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 11pt; color: var(--cinza); letter-spacing: 0.6pt; text-transform: uppercase; }
+  .capa h1 { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 24pt; line-height: 1.2; color: var(--azul); margin: 6pt 0 6pt 0; }
+  .capa .subtitulo { font-size: 13pt; color: var(--cinza); font-style: italic; }
+  .capa .regua { width: 60mm; height: 2pt; background: var(--azul); margin: 12pt auto; }
+  .capa .bloco { font-size: 11.5pt; line-height: 1.6; }
+  .capa .rotulo { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 9pt; color: var(--cinza); text-transform: uppercase; letter-spacing: 0.8pt; margin-top: 14pt; }
+  .capa .local { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 11pt; color: var(--azul); line-height: 1.5; }
+
+  /* Corpo */
+  h2 { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 13pt; color: var(--azul); margin: 14pt 0 5pt 0; padding-bottom: 2pt; border-bottom: 1.2pt solid var(--azul); break-after: avoid; }
+  h2:first-of-type { margin-top: 0; }
+  h3 { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 10.5pt; color: var(--azul); margin: 9pt 0 3pt 0; break-after: avoid; }
+  p { margin: 0 0 6pt 0; text-align: justify; }
+  b { color: var(--azul); }
+  pre { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 8pt; line-height: 1.22; background: #f6f8fa; border: 1px solid var(--linha); border-left: 3pt solid var(--azul); border-radius: 3pt; padding: 6pt 8pt; margin: 4pt 0 9pt 0; white-space: pre-wrap; break-inside: avoid; }
+  code { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 9.2pt; background: var(--azul-claro); border-radius: 2pt; padding: 0 1.5pt; }
+  pre code, td code { background: none; padding: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 9pt 0; font-size: 9.3pt; break-inside: avoid; }
+  th { font-family: "Segoe UI", Calibri, Arial, sans-serif; background: var(--azul); color: #fff; font-weight: 600; text-align: left; padding: 3pt 7pt; }
+  td { border-bottom: 1px solid var(--linha); padding: 2.5pt 7pt; text-align: left; vertical-align: top; }
+  tr:nth-child(even) td { background: #f4f7fa; }
+  ul { margin: 0 0 6pt 0; padding-left: 16pt; }
+  li { margin-bottom: 2pt; }
+  li::marker { color: var(--azul); }
+  .estreita td:first-child { white-space: nowrap; width: 1%; }
+  .lado { display: flex; gap: 10pt; break-inside: avoid; }
+  .lado > * { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+
+<section class="capa">
+  <div class="instituicao">
+    <div class="usp">UNIVERSIDADE DE SÃO PAULO</div>
+    <div class="unidade">Faculdade de Filosofia, Ciências e Letras de Ribeirão Preto</div>
+    <div class="unidade">Departamento de Computação e Matemática</div>
+  </div>
+  <img src="../image.png" alt="Brasão da USP">
+  <div class="meio">
+    <div class="disciplina">5954023 - Compiladores</div>
+    <h1>MiniComp: Analisador Sintático<br>para uma Linguagem com Funções</h1>
+    <div class="subtitulo">Projeto Prático 2: análise léxica e sintática com Flex e Bison</div>
+    <div class="regua"></div>
+    <div class="rotulo">Integrantes</div>
+    <div class="bloco">
+      Francisco Eduardo Fontenele Ramos Neto (15452569)<br>
+      Guilherme Borges de Pádua Barbosa (15653045)<br>
+      Vinicius Botte (15522900)
+    </div>
+    <div class="rotulo">Professor</div>
+    <div class="bloco">Prof. Dr. José Augusto Baranauskas</div>
+  </div>
+  <div class="local">Ribeirão Preto<br>Novembro de 2026</div>
+</section>
+
+<h2>1. Visão geral</h2>
+<p>O projeto tem dois programas em C99, cada um com um analisador léxico em Flex e um sintático em Bison. O <code>minicomp</code> recebe um programa MiniComp e informa se ele está sintaticamente correto; em caso de erro, indica a linha e a coluna, o token inesperado, os tokens que eram esperados e, quando o contexto permite, a causa provável. O <code>quimica</code> é o desafio adicional: reconhece fórmulas e equações químicas, uma por linha.</p>
+<table class="estreita">
+<tr><th>Arquivo</th><th>Papel</th></tr>
+<tr><td><code>src/minicomp.l</code></td><td>Etapa 1: tokens, posição de cada token, erros léxicos e o contexto usado nas mensagens de erro</td></tr>
+<tr><td><code>src/minicomp.y</code></td><td>Etapa 2: gramática, precedência, recuperação de erros e montagem da árvore sintática</td></tr>
+<tr><td><code>src/erros.c</code></td><td>Etapa 3: formato das mensagens, lista de esperados e as regras que produzem as dicas</td></tr>
+<tr><td><code>src/ast.c</code>, <code>src/fonte.c</code>, <code>src/main.c</code></td><td>árvore e sua impressão, leitura do arquivo e trechos marcados, linha de comando</td></tr>
+<tr><td><code>src/quimica.l</code>, <code>src/quimica.y</code></td><td>desafio adicional</td></tr>
+<tr><td><code>tests/</code></td><td>Etapa 4: 80 casos com a saída esperada e o script <code>run_tests.sh</code></td></tr>
+</table>
+<p>A integração entre Flex e Bison é a usual: o parser chama <code>yylex()</code>, que devolve o código do token e preenche <code>yylval</code> (o texto de identificadores e números) e <code>yylloc</code> (linha e coluna de início e fim). As posições vêm de <code>%locations</code> e são calculadas pela macro <code>YY_USER_ACTION</code>, que avança o contador de colunas a cada caractere, contando um caractere UTF-8 como uma coluna. O arquivo inteiro é lido para a memória antes da análise e entregue ao Flex com <code>yy_scan_bytes</code>; assim as mensagens de erro podem mostrar a linha do problema com um marcador embaixo do token.</p>
+
+<h2>2. Analisador léxico</h2>
+<p>As palavras reservadas são <code>int</code>, <code>if</code>, <code>else</code>, <code>while</code>, <code>return</code> e <code>print</code>. Identificadores seguem a regra do C (<code>[A-Za-z_][A-Za-z0-9_]*</code>) e constantes são inteiros decimais. Operadores de dois caracteres (<code>== != &lt;= &gt;= &amp;&amp; ||</code>) são tokens nomeados; os de um caractere usam o próprio caractere como código, como na gramática do enunciado. Espaços e comentários são descartados: <code>//</code> até o fim da linha e <code>/* ... */</code> num estado exclusivo do Flex, que guarda a posição de abertura para acusar um comentário não fechado.</p>
+<p>Erros léxicos têm mensagem própria. O lexer imprime o erro e devolve ao parser o token <code>ERRO_LEXICO</code>, que não aparece em nenhuma regra; o parser então entra em recuperação, mas o relato do erro sintático correspondente é suprimido, para que o mesmo problema não gere duas mensagens. Alguns casos tratados:</p>
+<table class="estreita">
+<tr><th>Entrada</th><th>Mensagem</th></tr>
+<tr><td><code>x++;</code> <code>i += 2;</code></td><td>o operador '++' não existe no MiniComp; use a atribuição 'x = x + 1;'</td></tr>
+<tr><td><code>a &amp; b</code></td><td>o operador '&amp;' não existe no MiniComp; o E lógico é '&amp;&amp;'</td></tr>
+<tr><td><code>int ação = 1;</code></td><td>identificador inválido 'ação' (um erro para a palavra toda, e não um por letra acentuada)</td></tr>
+<tr><td><code>123abc</code></td><td>número malformado '123abc'</td></tr>
+<tr><td><code>print("ola")</code>, <code>v[10]</code></td><td>o MiniComp não tem strings / vetores</td></tr>
+<tr><td><code>/* ...</code> sem fim</td><td>comentário de bloco aberto na linha 2 não foi fechado com '*/'</td></tr>
+<tr><td><code>99999999999</code></td><td>aviso: a constante é maior que o maior int (o programa continua correto)</td></tr>
+</table>
+<p><code>++</code> e <code>+=</code> são reconhecidos como um token só pela regra do maior casamento, a mesma do C. Consequência: <code>a--b</code> é erro, também como em C. A opção <code>--tokens</code> lista cada token com posição e lexema, o que permite conferir a Etapa 1 isoladamente.</p>
+<p>Além dos tokens, o lexer guarda um contexto que o parser não usa para reconhecer a linguagem, mas que torna as mensagens de erro específicas: os quatro últimos tokens, a pilha de <code>(</code> e <code>{</code> ainda abertos e, para cada um, quem o abriu (um <code>if</code>, um <code>while</code>, a lista de parâmetros da função <code>soma</code>, a chamada de <code>soma</code>...) e o recuo da linha onde está. Um <code>(</code> nunca atravessa um <code>;</code> ou uma chave no MiniComp, então a pilha de parênteses é esvaziada nesses tokens. A limpeza fica para o token seguinte, para que um erro justamente no <code>;</code> ainda veja o <code>(</code> aberto.</p>
+
+<h2>3. Gramática</h2>
+<p>A gramática segue a da seção 4 do enunciado. Para as expressões, em vez de uma cascata de não terminais (<code>expr_ou</code>, <code>expr_e</code>, <code>termo</code>, <code>fator</code>...), usamos uma única regra ambígua e deixamos o Bison resolver a ambiguidade com declarações de precedência, que é o que elas existem para fazer:</p>
+<div class="lado">
+<pre>expressao
+    : expressao OR expressao
+    | expressao AND expressao
+    | expressao EQ expressao  | ... NE ...
+    | expressao '&lt;' expressao | ... '&gt;' LE GE
+    | expressao '+' expressao | ... '-'
+    | expressao '*' expressao | ... '/' '%'
+    | '!' expressao
+    | '-' expressao %prec UNARIO
+    | '(' expressao ')'
+    | NUM | ID | chamada_funcao
+    ;</pre>
+<pre>/* da menor para a maior precedência */
+%left OR
+%left AND
+%left EQ NE
+%left '&lt;' '&gt;' LE GE
+%left '+' '-'
+%left '*' '/' '%'
+%precedence '!' UNARIO</pre>
+</div>
+<p>Os níveis são os do C. Num conflito deslocamento/redução entre <code>expressao '+' expressao .</code> e um <code>'*'</code> no lookahead, o Bison compara a precedência da regra (a do <code>'+'</code>) com a do token e desloca, porque <code>'*'</code> é mais forte; com outro <code>'+'</code> no lookahead, a precedência é igual e o <code>%left</code> manda reduzir, o que dá a associatividade à esquerda (<code>a - b - c = (a - b) - c</code>). O menos unário usa o mesmo token do binário, então a regra recebe a precedência do pseudo-token <code>UNARIO</code> com <code>%prec</code>; sem isso, <code>-a * b</code> seria lido como <code>-(a * b)</code>. Chamadas entram nas expressões pela própria regra <code>chamada_funcao</code>, o que permite <code>soma(2, soma(3, 4))</code> e <code>fatorial(n - 1) + 5</code>. Com isso a gramática não tem nenhum conflito, e o arquivo declara <code>%expect 0</code> para que o build falhe se algum aparecer numa mudança futura.</p>
+<p>Duas extensões pequenas: <code>else if</code> é aceito (<code>IF '(' expressao ')' bloco ELSE condicional</code>), como em C; e não há ambiguidade do else pendente, porque os corpos de <code>if</code> e <code>while</code> são sempre blocos entre chaves. Fora isso a linguagem é exatamente a do enunciado: sem variáveis globais, sem comando vazio, <code>print</code> com uma única expressão, <code>return</code> sempre com expressão.</p>
+<p>As ações semânticas montam uma árvore sintática, mostrada com <code>--arvore</code>. Ela não é necessária para decidir se o programa está correto, mas mostra como cada expressão foi agrupada e serviu para testar a precedência (seção 6). Nós e textos ficam numa arena liberada de uma vez ao fim de cada arquivo, o que dispensa <code>%destructor</code>: nós abandonados durante a recuperação de erros também são liberados.</p>
+<div class="lado">
+<pre>$ minicomp --arvore t.mc
+programa (1 função)
+└── função int main()  [linha 1]
+    └── bloco
+        ├── print
+        │   └── +
+        │       ├── a
+        │       └── *
+        │           ├── b
+        │           └── 3
+        └── return
+            └── 0</pre>
+<pre>        ├── if-else
+        │   ├── condição: &gt;
+        │   │   ├── x
+        │   │   └── 0
+        │   ├── então: bloco
+        │   │   └── print
+        │   │       └── x
+        │   └── senão: if
+        │       ├── condição: &lt;
+        │       │   ├── x
+        │       │   └── 0
+        │       └── então: bloco ...</pre>
+</div>
+
+<h2>4. Tratamento de erros</h2>
+<h3>4.1 Formato e conjunto de esperados</h3>
+<p>Usamos <code>%define parse.error custom</code> (Bison 3.6+), que entrega a uma função nossa, <code>yyreport_syntax_error</code>, o token inesperado e a lista dos tokens que seriam aceitos naquele ponto. Combinado com <code>%define parse.lac full</code> (<i>lookahead correction</i>), essa lista é exata: sem LAC, as reduções padrão das tabelas LALR podem fazer o parser detectar o erro num estado já reduzido e anunciar como esperados tokens que na verdade também dariam erro. A lista é agrupada antes de ser exibida: os 13 operadores binários viram "um operador", os inícios de expressão viram "uma expressão" e os de comando, "um comando".</p>
+<pre>Erro sintático na linha 3, coluna 5:          &lt;- a linha do token, como no exemplo do enunciado
+  Token inesperado: PRINT ('print')
+  Esperado: ';' ou um operador
+  Dica: falta ';' no fim da linha 2, depois de '10'.
+    2 |     int x = 10
+      |               ^ falta ';'?
+    3 |     print(x);
+      |     ^~~~~</pre>
+<h3>4.2 Dicas</h3>
+<p>As dicas são heurísticas implementadas em <code>erros.c</code>: cada regra olha o token inesperado, os anteriores, o conjunto de esperados e as pilhas de <code>(</code> e <code>{</code> do lexer. A primeira regra que se aplica vence; se nenhuma se aplica, a mensagem fica só com o token e os esperados. Alguns exemplos, todos com caso de teste:</p>
+<table class="estreita">
+<tr><th>Situação</th><th>Como é reconhecida</th><th>Dica</th></tr>
+<tr><td>Exemplo 1</td><td><code>';'</code> é esperado e o token está numa linha abaixo do anterior</td><td>falta ';' no fim da linha 2, depois de '10'</td></tr>
+<tr><td>Exemplo 2</td><td>anterior é <code>int</code>, esperado é só identificador, o <code>(</code> é de uma lista de parâmetros</td><td>parâmetro sem nome na função 'soma'</td></tr>
+<tr><td>Exemplo 3</td><td>anterior é <code>,</code>, token é <code>)</code>, o <code>(</code> é de uma chamada</td><td>argumento faltando depois da vírgula na chamada de 'soma'</td></tr>
+<tr><td>Exemplo 4</td><td>fim do arquivo com <code>{</code> abertos (ver 4.3)</td><td>falta '}': o bloco do 'if' aberto na linha 4 não foi fechado</td></tr>
+<tr><td><code>if (x = 5)</code></td><td><code>'='</code> dentro de parênteses ainda abertos</td><td>'=' é atribuição; para comparar use '=='</td></tr>
+<tr><td><code>if (x) print(x);</code></td><td>esperado só <code>'{'</code> logo depois do <code>)</code> de um if</td><td>o corpo do 'if' precisa estar entre chaves</td></tr>
+<tr><td><code>int x = 0;</code> fora de função</td><td>nível 0 de chaves, <code>int ID</code> seguido de <code>=</code></td><td>variáveis globais não são permitidas</td></tr>
+<tr><td><code>x + 1;</code></td><td>após um ID no início de comando só cabem <code>=</code> ou <code>(</code></td><td>uma expressão sozinha não é um comando</td></tr>
+<tr><td><code>2 * / 3</code>, <code>2 + ;</code></td><td>espera-se expressão e o anterior é operador</td><td>dois operadores seguidos / falta o operando à direita de '+'</td></tr>
+<tr><td><code>}; else</code></td><td><code>else</code> fora de lugar, precedido de <code>} ;</code></td><td>o ';' depois do '}' separa o 'else' do seu 'if'</td></tr>
+<tr><td><code>for (...)</code>, <code>void</code></td><td>identificador que é palavra do C</td><td>o MiniComp não tem 'for'; use 'while'</td></tr>
+</table>
+<h3>4.3 Chave esquecida</h3>
+<p>No exemplo 4 o parser só percebe o problema no fim do arquivo, quando o <code>{</code> de <code>main</code> fica sem par. Mas o <code>}</code> que faltou é o do <code>if</code>: o <code>}</code> da linha 8, escrito na coluna 1, fechou o bloco do <code>if</code> (recuo 4). O lexer registra o primeiro <code>}</code> cujo recuo é menor que o da linha do <code>{</code> que ele fecha, e procura na pilha um <code>{</code> externo com o mesmo recuo. A dica então aponta a causa real, e o trecho marca o <code>{</code> da linha 4:</p>
+<pre>  Dica: falta '}': o bloco do 'if' aberto na linha 4 não foi fechado (pela indentação,
+        o '}' da linha 8 é o da função 'main', da linha 1).</pre>
+<h3>4.4 Recuperação</h3>
+<p>Depois de um erro o parser continua, para relatar todos os erros do arquivo de uma vez. A recuperação usa o token <code>error</code> do Bison em dois tipos de regra:</p>
+<pre>comando    : ... | error ';'                 /* descarta tokens até o próximo ';' */
+bloco      : '{' lista_comandos '}' | '{' lista_comandos error '}'
+declaracao : ... | INT ID '=' expressao error   /* idem em atribuição, print e return */</pre>
+<p>A primeira forma é o modo pânico clássico. A segunda trata o erro mais comum: quando o erro aparece logo depois de um comando completo, provavelmente falta o <code>;</code>. Como nada vem depois de <code>error</code> nessas regras, o parser reduz o comando na hora, sem descartar tokens, e o token que causou o erro começa o próximo comando. Num arquivo com cinco <code>;</code> faltando e um operando faltando, os seis erros são relatados, cada um com a linha certa (caso <code>recuperacao_varios_erros</code>). Para evitar cascatas, o Bison só volta a relatar erros depois de três tokens lidos com sucesso, e nós relatamos no máximo um erro por linha: um segundo erro na mesma linha quase sempre é consequência do primeiro.</p>
+
+<h2>5. Desafio adicional: fórmulas e reações químicas</h2>
+<p>A gramática parte da sugerida no enunciado e acrescenta colchetes, íons, elétron, estado físico e hidratos. A recursão <code>unidade: '(' formula ')' indice</code> dentro de <code>formula: formula unidade</code> é o mesmo mecanismo dos parênteses em expressões, e é o que reconhece <code>K4[Fe(CN)6]</code>. Cada linha é analisada sozinha; a regra <code>linha: error FIM_LINHA</code> descarta o resto de uma linha com erro e a análise segue na próxima.</p>
+<pre>linha    : FIM_LINHA | composto FIM_LINHA | lado seta lado FIM_LINHA | error FIM_LINHA
+lado     : composto | lado '+' composto
+composto : especie | COEF especie
+especie  : molecula carga estado | ELETRON estado
+molecula : formula | molecula PONTO formula | molecula PONTO COEF formula      /* CuSO4·5H2O */
+formula  : unidade | formula unidade
+unidade  : ELEMENTO indice | '(' formula ')' indice | '[' formula ']' indice</pre>
+<p><b>Índice ou coeficiente.</b> O mesmo dígito tem papéis diferentes em <code>2H2O</code>. O lexer decide: um número colado (sem espaço) a um elemento, <code>)</code> ou <code>]</code> é <code>INDICE</code>; qualquer outro é <code>COEF</code>. Isso também permite proibir espaço dentro de uma fórmula: <code>H2 O2</code> é um erro léxico ("espaço no meio de uma fórmula; para separar compostos use '+'") em vez de ser lido silenciosamente como <code>H2O2</code>. A carga é escrita depois de <code>^</code> (<code>SO4^2-</code>, <code>Na^+</code>) para não se confundir com o <code>+</code> que separa compostos. O token <code>ELEMENTO</code> aceita só os 118 símbolos da tabela periódica.</p>
+<p><b>Composição e balanceamento.</b> O valor semântico de cada fórmula é a sua composição: quantos átomos de cada elemento e a carga. As ações somam composições e multiplicam pelos índices e coeficientes; com isso o programa mostra a composição de cada fórmula e compara os dois lados de cada equação, átomo por átomo e carga. Isso vai além da sintaxe, mas sai quase de graça da gramática:</p>
+<pre>linha 16: CH4 + 2O2 -> CO2 + 2H2O
+  reação válida: 2 reagentes → 2 produtos; balanceada (C: 1, H: 4, O: 4)
+linha 28: Zn + H^+ -> Zn^2+ + H2
+  reação válida: 2 reagentes → 2 produtos; NÃO balanceada (H: 1 → 2, carga: +1 → +2)</pre>
+<p><b>Erros.</b> As quatro entradas inválidas do enunciado recebem dicas específicas: <code>H2O)</code> ("')' sem '(' correspondente"), <code>Ca(OH2</code> ("o '(' aberto na coluna 3 não foi fechado", com o <code>(</code> marcado), <code>2H2 + -&gt; H2O</code> ("falta um composto entre '+' e a seta") e <code>Na++Cl -&gt; NaCl</code> ("'+' repetido"). Outros casos testados: elemento inexistente, símbolo minúsculo (<code>h2o</code>, com a sugestão 'H'), índice zero, <code>=</code> no lugar da seta, duas setas, reagentes ou produtos faltando, <code>(</code> fechado com <code>]</code>, grupo vazio e coeficiente sem fórmula.</p>
+
+<h2>6. Testes e validação</h2>
+<p>O <code>make test</code> roda os dois programas sobre 80 casos e compara a saída (padrão e de erro, juntas) e o código de saída com um arquivo <code>.out</code> ao lado de cada caso, mostrando o diff de quem falhar.</p>
+<table class="estreita">
+<tr><th>Pasta</th><th>Casos</th><th>Conteúdo</th></tr>
+<tr><td><code>validos/</code></td><td>16</td><td>exemplo do enunciado; funções sem parâmetros e com até 6; chamadas aninhadas e recursivas (fibonacci, mdc); expressões com todos os níveis de precedência; estruturas de controle aninhadas em até seis níveis; <code>else if</code>; blocos vazios; unários repetidos; comentários em todas as posições; CRLF; programa inteiro numa linha</td></tr>
+<tr><td><code>invalidos/</code></td><td>53</td><td>os quatro exemplos do enunciado e 49 erros léxicos e sintáticos, inclusive arquivos com vários erros</td></tr>
+<tr><td><code>arvore/</code></td><td>5</td><td>árvore das expressões da seção 4.4, associatividade de cada operador e um exemplo de cada comando</td></tr>
+<tr><td><code>tokens/</code></td><td>2</td><td>todos os tokens da linguagem e todos os tipos de erro léxico</td></tr>
+<tr><td><code>quimica/</code></td><td>4</td><td>válidos e inválidos do enunciado, recursos extras e 20 tipos de erro</td></tr>
+</table>
+<p>Os casos de <code>arvore/</code> são o teste da precedência: a árvore de <code>a || b &amp;&amp; c == d &lt; e + f * -g</code>, por exemplo, mostra cada operador um nível abaixo do anterior. Além da suíte, rodamos os dois programas sobre 3000 mutações aleatórias dos casos de teste (tokens apagados, inseridos e trocados, arquivos cortados no meio) para conferir que nenhuma entrada derruba o analisador: todas terminaram com código 0 ou 1. A compilação usa <code>-Wall -Wextra</code> sem nenhum aviso, e a gramática não tem conflitos.</p>
+
+<h2>7. Decisões de interpretação</h2>
+<ul>
+<li>A linha informada no erro é a do token inesperado, como no exemplo do enunciado (<code>Erro sintático na linha 3</code> para o <code>;</code> que falta na linha 2). A dica diz onde está o problema e o trecho mostra as duas linhas.</li>
+<li>Não há análise semântica: função ou variável não declarada e número errado de argumentos não são erros, como o enunciado permite. Uma função sem <code>return</code> também é aceita, porque a gramática admite bloco vazio.</li>
+<li><code>else if</code> é aceito como abreviação de <code>else { if ... }</code>.</li>
+<li><code>++</code>, <code>--</code> e as atribuições compostas são erros léxicos com sugestão, em vez de virarem dois tokens válidos.</li>
+<li>Uma constante maior que 2147483647 gera um aviso, sem tornar o programa incorreto.</li>
+<li>No desafio, espaços não podem aparecer dentro de uma fórmula e a carga é escrita com <code>^</code>.</li>
+</ul>
+
+</body>
+</html>
