@@ -1,0 +1,11 @@
+$ minicomp virgula_sobrando_parametros.mc
+Arquivo: virgula_sobrando_parametros.mc
+Erro sintático na linha 1, coluna 23:
+  Token inesperado: ')'
+  Esperado: 'int'
+  Dica: vírgula sobrando na lista de parâmetros de 'soma': falta um parâmetro depois de ','.
+    1 | int soma(int a, int b,) {
+      |                       ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

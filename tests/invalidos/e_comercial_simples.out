@@ -1,0 +1,10 @@
+$ minicomp e_comercial_simples.mc
+Arquivo: e_comercial_simples.mc
+Erro léxico na linha 3, coluna 15:
+  O operador '&' não existe no MiniComp.
+  Dica: o E lógico é '&&'.
+    3 |     if (a > 0 & a < 10) {
+      |               ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

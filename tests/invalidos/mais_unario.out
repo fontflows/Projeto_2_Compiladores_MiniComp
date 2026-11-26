@@ -1,0 +1,11 @@
+$ minicomp mais_unario.mc
+Arquivo: mais_unario.mc
+Erro sintático na linha 2, coluna 13:
+  Token inesperado: '+'
+  Esperado: uma expressão
+  Dica: o MiniComp não tem '+' unário; os operadores unários são '-' e '!'.
+    2 |     int x = +5;
+      |             ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

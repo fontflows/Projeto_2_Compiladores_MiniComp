@@ -1,0 +1,6 @@
+$ minicomp fim_de_linha_crlf.mc
+Arquivo: fim_de_linha_crlf.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (1):
+  linha   2: int main()
+[código de saída: 0]

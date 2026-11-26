@@ -1,0 +1,7 @@
+$ minicomp unarios.mc
+Arquivo: unarios.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (2):
+  linha   2: int neg(int x)
+  linha   6: int main()
+[código de saída: 0]

@@ -1,0 +1,11 @@
+$ minicomp ex3_argumento_faltando.mc
+Arquivo: ex3_argumento_faltando.mc
+Erro sintático na linha 2, coluna 22:
+  Token inesperado: ')'
+  Esperado: uma expressão
+  Dica: argumento faltando depois da vírgula na chamada de 'soma'.
+    2 |     int x = soma(10, );
+      |                      ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

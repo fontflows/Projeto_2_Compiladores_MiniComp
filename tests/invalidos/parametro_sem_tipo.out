@@ -1,0 +1,11 @@
+$ minicomp parametro_sem_tipo.mc
+Arquivo: parametro_sem_tipo.mc
+Erro sintático na linha 1, coluna 11:
+  Token inesperado: ID ('x')
+  Esperado: 'int' ou ')'
+  Dica: cada parâmetro precisa do tipo: escreva 'int x'.
+    1 | int dobro(x) {
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

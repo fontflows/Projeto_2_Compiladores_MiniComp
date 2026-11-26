@@ -1,0 +1,27 @@
+$ minicomp varios_erros.mc
+Arquivo: varios_erros.mc
+Erro sintático na linha 3, coluna 5:
+  Token inesperado: INT ('int')
+  Esperado: ';' ou um operador
+  Dica: falta ';' no fim da linha 2, depois de '10'.
+    2 |     int x = 10
+      |               ^ falta ';'?
+    3 |     int y = ;
+      |     ^~~
+
+Erro sintático na linha 3, coluna 13:
+  Token inesperado: ';'
+  Esperado: uma expressão
+  Dica: falta o valor depois de '='.
+    3 |     int y = ;
+      |             ^
+
+Erro sintático na linha 4, coluna 13:
+  Token inesperado: '*'
+  Esperado: uma expressão
+  Dica: dois operadores seguidos: falta um operando entre '+' e '*'.
+    4 |     x = x + * 2;
+      |             ^
+
+Resultado: programa sintaticamente incorreto (3 erros).
+[código de saída: 1]

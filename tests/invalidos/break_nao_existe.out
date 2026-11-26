@@ -1,0 +1,11 @@
+$ minicomp break_nao_existe.mc
+Arquivo: break_nao_existe.mc
+Erro sintático na linha 3, coluna 14:
+  Token inesperado: ';'
+  Esperado: '(' ou '='
+  Dica: o MiniComp não tem 'break', 'continue' nem 'goto'; controle o laço pela condição do 'while'.
+    3 |         break;
+      |              ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

@@ -1,0 +1,8 @@
+$ minicomp sem_checagem_semantica.mc
+Arquivo: sem_checagem_semantica.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (3):
+  linha   4: int a()
+  linha   8: int main()
+  linha  12: int b(int x)
+[código de saída: 0]

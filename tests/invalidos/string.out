@@ -1,0 +1,10 @@
+$ minicomp string.mc
+Arquivo: string.mc
+Erro léxico na linha 2, coluna 11:
+  O MiniComp não tem strings.
+  Dica: print recebe uma expressão inteira, como em print(x + 1).
+    2 |     print("ola");
+      |           ^~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

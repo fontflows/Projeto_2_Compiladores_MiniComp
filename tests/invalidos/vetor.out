@@ -1,0 +1,9 @@
+$ minicomp vetor.mc
+Arquivo: vetor.mc
+Erro léxico na linha 2, coluna 10:
+  O MiniComp não tem vetores: '[' e ']' não fazem parte da linguagem.
+    2 |     int v[10];
+      |          ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

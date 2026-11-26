@@ -1,0 +1,7 @@
+$ minicomp blocos_vazios.mc
+Arquivo: blocos_vazios.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (2):
+  linha   2: int nada()
+  linha   5: int main()
+[código de saída: 0]

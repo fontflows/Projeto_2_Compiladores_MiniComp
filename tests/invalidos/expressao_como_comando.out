@@ -1,0 +1,11 @@
+$ minicomp expressao_como_comando.mc
+Arquivo: expressao_como_comando.mc
+Erro sintático na linha 3, coluna 7:
+  Token inesperado: '+'
+  Esperado: '(' ou '='
+  Dica: uma expressão sozinha não é um comando: use uma atribuição ('x = ...;') ou uma chamada ('x(...);').
+    3 |     x + 1;
+      |       ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

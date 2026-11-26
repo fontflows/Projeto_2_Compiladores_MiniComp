@@ -1,0 +1,11 @@
+$ minicomp condicao_vazia.mc
+Arquivo: condicao_vazia.mc
+Erro sintático na linha 2, coluna 12:
+  Token inesperado: ')'
+  Esperado: uma expressão
+  Dica: a condição do 'while' está vazia.
+    2 |     while () {
+      |            ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

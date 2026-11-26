@@ -1,0 +1,11 @@
+$ minicomp atribuicao_na_condicao.mc
+Arquivo: atribuicao_na_condicao.mc
+Erro sintático na linha 3, coluna 11:
+  Token inesperado: '='
+  Esperado: '(', ')' ou um operador
+  Dica: '=' é atribuição e não pode aparecer dentro de uma expressão; para comparar use '=='.
+    3 |     if (x = 5) {
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

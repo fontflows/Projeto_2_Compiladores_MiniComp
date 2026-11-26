@@ -1,0 +1,11 @@
+$ minicomp comando_fora_de_funcao.mc
+Arquivo: comando_fora_de_funcao.mc
+Erro sintático na linha 1, coluna 1:
+  Token inesperado: PRINT ('print')
+  Esperado: 'int'
+  Dica: fora das funções só pode haver definições de funções: int nome(parâmetros) { ... }.
+    1 | print(1);
+      | ^~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

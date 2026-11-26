@@ -1,0 +1,12 @@
+$ minicomp parentese_sem_fechar_if.mc
+Arquivo: parentese_sem_fechar_if.mc
+Erro sintático na linha 3, coluna 17:
+  Token inesperado: '{'
+  Esperado: ')' ou um operador
+  Dica: o '(' do 'if' aberto na linha 3, coluna 8 não foi fechado.
+    3 |     if ((x > 0) {
+      |                 ^
+      |        ^ aberto aqui
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

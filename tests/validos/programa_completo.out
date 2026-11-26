@@ -1,0 +1,10 @@
+$ minicomp programa_completo.mc
+Arquivo: programa_completo.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (5):
+  linha   6: int eh_primo(int n)
+  linha  21: int potencia(int base, int expoente)
+  linha  32: int passos_collatz(int n)
+  linha  45: int soma_digitos(int n)
+  linha  57: int main()
+[código de saída: 0]

@@ -1,0 +1,11 @@
+$ minicomp variavel_global.mc
+Arquivo: variavel_global.mc
+Erro sintático na linha 1, coluna 14:
+  Token inesperado: '='
+  Esperado: '('
+  Dica: variáveis globais não são permitidas: fora das funções só pode haver definições de funções 'int nome(parâmetros) { ... }'.
+    1 | int contador = 0;
+      |              ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

@@ -1,0 +1,11 @@
+$ minicomp parentese_a_mais.mc
+Arquivo: parentese_a_mais.mc
+Erro sintático na linha 2, coluna 20:
+  Token inesperado: ')'
+  Esperado: ';' ou um operador
+  Dica: ')' sem '(' correspondente.
+    2 |     int x = (1 + 2));
+      |                    ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

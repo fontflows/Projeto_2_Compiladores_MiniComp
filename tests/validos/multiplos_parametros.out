@@ -1,0 +1,11 @@
+$ minicomp multiplos_parametros.mc
+Arquivo: multiplos_parametros.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (6):
+  linha   2: int id(int a)
+  linha   6: int soma2(int a, int b)
+  linha  10: int soma3(int a, int b, int c)
+  linha  14: int media4(int a, int b, int c, int d)
+  linha  18: int polinomio(int x, int a, int b, int c, int d, int e)
+  linha  22: int main()
+[código de saída: 0]

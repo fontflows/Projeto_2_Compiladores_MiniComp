@@ -1,0 +1,10 @@
+$ minicomp atribuicao_composta.mc
+Arquivo: atribuicao_composta.mc
+Erro léxico na linha 3, coluna 7:
+  O operador '+=' não existe no MiniComp.
+  Dica: escreva a atribuição completa: 'x = x + y;'.
+    3 |     i += 2;
+      |       ^~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

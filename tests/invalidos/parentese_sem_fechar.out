@@ -1,0 +1,12 @@
+$ minicomp parentese_sem_fechar.mc
+Arquivo: parentese_sem_fechar.mc
+Erro sintático na linha 2, coluna 23:
+  Token inesperado: ';'
+  Esperado: ')' ou um operador
+  Dica: o '(' aberto na linha 2 não foi fechado.
+    2 |     int x = (1 + 2 * 3;
+      |                       ^
+      |             ^ aberto aqui
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

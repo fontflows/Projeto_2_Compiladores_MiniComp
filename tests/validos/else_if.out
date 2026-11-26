@@ -1,0 +1,8 @@
+$ minicomp else_if.mc
+Arquivo: else_if.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (3):
+  linha   2: int classifica(int nota)
+  linha  16: int sinal(int x)
+  linha  25: int main()
+[código de saída: 0]

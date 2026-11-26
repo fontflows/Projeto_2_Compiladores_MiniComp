@@ -1,0 +1,16 @@
+$ minicomp identificador_acentuado.mc
+Arquivo: identificador_acentuado.mc
+Erro léxico na linha 2, coluna 9:
+  Identificador inválido 'ação'.
+  Dica: identificadores só podem ter letras sem acento, dígitos e '_'.
+    2 |     int ação = 1;
+      |         ^~~~
+
+Erro léxico na linha 3, coluna 12:
+  Identificador inválido 'ação'.
+  Dica: identificadores só podem ter letras sem acento, dígitos e '_'.
+    3 |     return ação;
+      |            ^~~~
+
+Resultado: programa sintaticamente incorreto (2 erros).
+[código de saída: 1]

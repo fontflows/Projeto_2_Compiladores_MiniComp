@@ -1,0 +1,14 @@
+$ minicomp ex4_bloco_sem_fechar.mc
+Arquivo: ex4_bloco_sem_fechar.mc
+Erro sintático na linha 8, coluna 2:
+  Token inesperado: fim do arquivo
+  Esperado: 'else', '}' ou um comando
+  Dica: falta '}': o bloco do 'if' aberto na linha 4 não foi fechado (pela indentação, o '}' da linha 8 é o da função 'main', da linha 1).
+    4 |     if (x > 5) {
+      |                ^ bloco aberto aqui
+      :
+    8 | }
+      |  ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

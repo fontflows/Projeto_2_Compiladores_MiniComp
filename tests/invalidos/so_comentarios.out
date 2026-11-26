@@ -1,0 +1,11 @@
+$ minicomp so_comentarios.mc
+Arquivo: so_comentarios.mc
+Erro sintático na linha 1, coluna 1:
+  Token inesperado: fim do arquivo
+  Esperado: 'int'
+  Dica: o arquivo não tem código, só comentários e espaços; um programa MiniComp precisa de pelo menos uma função, como 'int main() { return 0; }'.
+    1 | // nada aqui
+      | ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

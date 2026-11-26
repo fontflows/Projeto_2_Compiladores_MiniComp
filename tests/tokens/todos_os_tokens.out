@@ -1,0 +1,62 @@
+$ minicomp --tokens todos_os_tokens.mc
+Arquivo: todos_os_tokens.mc
+Tokens:
+  LIN:COL   TOKEN          LEXEMA
+  2:1       INT            int
+  2:5       IF             if
+  2:8       ELSE           else
+  2:13      WHILE          while
+  2:19      RETURN         return
+  2:26      PRINT          print
+  3:1       ID             nome
+  3:6       ID             _x
+  3:9       ID             var1
+  3:14      NUM            0
+  3:16      NUM            42
+  3:19      NUM            2147483647
+  4:1       MAIS           +
+  4:3       MENOS          -
+  4:5       VEZES          *
+  4:7       DIVIDE         /
+  4:9       RESTO          %
+  4:11      EQ             ==
+  4:14      NE             !=
+  4:17      LT             <
+  4:19      GT             >
+  4:21      LE             <=
+  4:24      GE             >=
+  4:27      AND            &&
+  4:30      OR             ||
+  4:33      NOT            !
+  4:35      ATRIB          =
+  4:37      ABRE_PAR       (
+  4:39      FECHA_PAR      )
+  4:41      ABRE_CHAVE     {
+  4:43      FECHA_CHAVE    }
+  4:45      PONTO_VIRGULA  ;
+  4:47      VIRGULA        ,
+  5:1       ID             a
+  5:2       LE             <=
+  5:4       ID             b
+  5:5       GE             >=
+  5:7       ID             c
+  5:8       EQ             ==
+  5:10      ID             d
+  5:11      NE             !=
+  5:13      ID             e
+  5:14      AND            &&
+  5:16      ID             f
+  5:17      OR             ||
+  5:19      NOT            !
+  5:20      ID             g
+  (47 tokens)
+
+Erro sintático na linha 2, coluna 5:
+  Token inesperado: IF ('if')
+  Esperado: um identificador
+  Dica: 'if' é palavra reservada e não pode ser usada como nome.
+    2 | int if else while return print
+      |     ^~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

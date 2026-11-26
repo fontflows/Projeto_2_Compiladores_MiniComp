@@ -1,0 +1,7 @@
+$ minicomp controle_aninhado.mc
+Arquivo: controle_aninhado.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (2):
+  linha   2: int primo(int n)
+  linha  16: int main()
+[código de saída: 0]

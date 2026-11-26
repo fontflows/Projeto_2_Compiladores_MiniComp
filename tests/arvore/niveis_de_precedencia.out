@@ -1,0 +1,69 @@
+$ minicomp --arvore niveis_de_precedencia.mc
+Arquivo: niveis_de_precedencia.mc
+Resultado: programa sintaticamente correto.
+
+Árvore sintática:
+programa (1 função)
+└── função int main()  [linha 3]
+    └── bloco
+        ├── print
+        │   └── ||
+        │       ├── a
+        │       └── &&
+        │           ├── b
+        │           └── ==
+        │               ├── c
+        │               └── <
+        │                   ├── d
+        │                   └── +
+        │                       ├── e
+        │                       └── *
+        │                           ├── f
+        │                           └── - (unário)
+        │                               └── g
+        ├── print
+        │   └── ||
+        │       ├── &&
+        │       │   ├── ==
+        │       │   │   ├── <
+        │       │   │   │   ├── +
+        │       │   │   │   │   ├── *
+        │       │   │   │   │   │   ├── - (unário)
+        │       │   │   │   │   │   │   └── g
+        │       │   │   │   │   │   └── f
+        │       │   │   │   │   └── e
+        │       │   │   │   └── d
+        │       │   │   └── c
+        │       │   └── b
+        │       └── a
+        ├── print
+        │   └── &&
+        │       ├── ! (unário)
+        │       │   └── a
+        │       └── b
+        ├── print
+        │   └── ! (unário)
+        │       └── &&
+        │           ├── a
+        │           └── b
+        ├── print
+        │   └── *
+        │       ├── - (unário)
+        │       │   └── a
+        │       └── b
+        ├── print
+        │   └── - (unário)
+        │       └── *
+        │           ├── a
+        │           └── b
+        ├── print
+        │   └── ==
+        │       ├── <
+        │       │   ├── a
+        │       │   └── b
+        │       └── >
+        │           ├── c
+        │           └── d
+        └── return
+            └── 0
+[código de saída: 0]

@@ -1,0 +1,10 @@
+$ minicomp numero_malformado.mc
+Arquivo: numero_malformado.mc
+Erro léxico na linha 2, coluna 13:
+  Número malformado '123abc'.
+  Dica: um identificador não pode começar com dígito, e constantes são apenas inteiros decimais.
+    2 |     int x = 123abc;
+      |             ^~~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

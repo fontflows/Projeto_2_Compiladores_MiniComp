@@ -1,0 +1,9 @@
+$ minicomp caractere_invalido.mc
+Arquivo: caractere_invalido.mc
+Erro léxico na linha 2, coluna 16:
+  Caractere inválido '@'.
+    2 |     int x = 10 @ 3;
+      |                ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

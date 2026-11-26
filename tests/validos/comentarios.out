@@ -1,0 +1,6 @@
+$ minicomp comentarios.mc
+Arquivo: comentarios.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (1):
+  linha   5: int main()
+[código de saída: 0]

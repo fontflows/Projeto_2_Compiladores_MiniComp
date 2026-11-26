@@ -1,0 +1,11 @@
+$ minicomp ex2_parametro_sem_nome.mc
+Arquivo: ex2_parametro_sem_nome.mc
+Erro sintático na linha 1, coluna 20:
+  Token inesperado: ')'
+  Esperado: um identificador
+  Dica: parâmetro sem nome na função 'soma': cada parâmetro deve ter a forma 'int nome'.
+    1 | int soma(int a, int) {
+      |                    ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

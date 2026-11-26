@@ -1,0 +1,9 @@
+$ minicomp funcoes_sem_parametros.mc
+Arquivo: funcoes_sem_parametros.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (4):
+  linha   2: int zero()
+  linha   6: int um()
+  linha  10: int aviso()
+  linha  15: int main()
+[código de saída: 0]

@@ -1,0 +1,12 @@
+$ minicomp falta_ponto_virgula_antes_chave.mc
+Arquivo: falta_ponto_virgula_antes_chave.mc
+Erro sintático na linha 2, coluna 14:
+  Token inesperado: '}'
+  Esperado: ';' ou um operador
+  Dica: falta ';' antes de '}'.
+    2 |     return 0 }
+      |              ^
+      |             ^ falta ';'?
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

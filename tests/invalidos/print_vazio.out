@@ -1,0 +1,11 @@
+$ minicomp print_vazio.mc
+Arquivo: print_vazio.mc
+Erro sintático na linha 2, coluna 11:
+  Token inesperado: ')'
+  Esperado: uma expressão
+  Dica: 'print' precisa de uma expressão entre os parênteses.
+    2 |     print();
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

@@ -1,0 +1,7 @@
+$ minicomp nomes.mc
+Arquivo: nomes.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (2):
+  linha   2: int printf(int x)
+  linha   6: int main()
+[código de saída: 0]

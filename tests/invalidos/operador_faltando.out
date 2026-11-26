@@ -1,0 +1,11 @@
+$ minicomp operador_faltando.mc
+Arquivo: operador_faltando.mc
+Erro sintático na linha 4, coluna 15:
+  Token inesperado: ID ('b')
+  Esperado: '(', ';' ou um operador
+  Dica: falta um operador entre 'a' e 'b'.
+    4 |     int c = a b;
+      |               ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

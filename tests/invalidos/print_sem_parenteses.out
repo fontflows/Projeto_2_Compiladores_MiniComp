@@ -1,0 +1,11 @@
+$ minicomp print_sem_parenteses.mc
+Arquivo: print_sem_parenteses.mc
+Erro sintático na linha 2, coluna 11:
+  Token inesperado: NUM ('5')
+  Esperado: '('
+  Dica: 'print' exige parênteses: print(expressão);.
+    2 |     print 5;
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

@@ -1,0 +1,11 @@
+$ minicomp for_nao_existe.mc
+Arquivo: for_nao_existe.mc
+Erro sintático na linha 3, coluna 12:
+  Token inesperado: '='
+  Esperado: '(', ')', ',' ou um operador
+  Dica: o MiniComp não tem 'for' nem 'do'; a única repetição é 'while (condição) { ... }'.
+    3 |     for (i = 0; i < 10; i = i + 1) {
+      |            ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

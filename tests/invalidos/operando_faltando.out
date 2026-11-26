@@ -1,0 +1,11 @@
+$ minicomp operando_faltando.mc
+Arquivo: operando_faltando.mc
+Erro sintático na linha 2, coluna 17:
+  Token inesperado: ';'
+  Esperado: uma expressão
+  Dica: expressão incompleta: falta o operando à direita de '+'.
+    2 |     int x = 2 + ;
+      |                 ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

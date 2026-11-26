@@ -1,0 +1,11 @@
+$ minicomp if_sem_chaves.mc
+Arquivo: if_sem_chaves.mc
+Erro sintático na linha 4, coluna 9:
+  Token inesperado: PRINT ('print')
+  Esperado: '{'
+  Dica: o corpo do 'if' precisa estar entre chaves: if (...) { ... }.
+    4 |         print(x);
+      |         ^~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

@@ -1,0 +1,14 @@
+$ minicomp chaves_sem_fechar_varias.mc
+Arquivo: chaves_sem_fechar_varias.mc
+Erro sintático na linha 6, coluna 19:
+  Token inesperado: fim do arquivo
+  Esperado: '}' ou um comando
+  Dica: falta '}': há 3 blocos sem fechar; o mais interno é o bloco do 'if', aberto na linha 4.
+    4 |         if (i > 1) {
+      |                    ^ bloco aberto aqui
+      :
+    6 |         i = i + 1;
+      |                   ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

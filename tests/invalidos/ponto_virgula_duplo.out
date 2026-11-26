@@ -1,0 +1,11 @@
+$ minicomp ponto_virgula_duplo.mc
+Arquivo: ponto_virgula_duplo.mc
+Erro sintático na linha 2, coluna 15:
+  Token inesperado: ';'
+  Esperado: '}' ou um comando
+  Dica: ';' sobrando: o MiniComp não tem comando vazio.
+    2 |     int x = 1;;
+      |               ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

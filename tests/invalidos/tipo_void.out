@@ -1,0 +1,11 @@
+$ minicomp tipo_void.mc
+Arquivo: tipo_void.mc
+Erro sintático na linha 1, coluna 1:
+  Token inesperado: ID ('void')
+  Esperado: 'int'
+  Dica: o MiniComp só tem o tipo 'int': variáveis, parâmetros e retornos são todos int.
+    1 | void main() {
+      | ^~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

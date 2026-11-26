@@ -1,0 +1,8 @@
+$ minicomp precedencia.mc
+Arquivo: precedencia.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (3):
+  linha   3: int soma(int a, int b)
+  linha   7: int fatorial(int n)
+  linha  14: int main()
+[código de saída: 0]

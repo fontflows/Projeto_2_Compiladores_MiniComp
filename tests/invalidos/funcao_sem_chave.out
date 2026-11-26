@@ -1,0 +1,11 @@
+$ minicomp funcao_sem_chave.mc
+Arquivo: funcao_sem_chave.mc
+Erro sintático na linha 2, coluna 5:
+  Token inesperado: INT ('int')
+  Esperado: '{'
+  Dica: o corpo da função 'main' deve começar com '{'.
+    2 |     int x = 1;
+      |     ^~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

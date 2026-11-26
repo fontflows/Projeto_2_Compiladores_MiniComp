@@ -1,0 +1,10 @@
+$ minicomp chamadas_aninhadas.mc
+Arquivo: chamadas_aninhadas.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (5):
+  linha   2: int soma(int a, int b)
+  linha   6: int dobro(int x)
+  linha  10: int fibonacci(int n)
+  linha  17: int mdc(int a, int b)
+  linha  24: int main()
+[código de saída: 0]

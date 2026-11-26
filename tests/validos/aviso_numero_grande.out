@@ -1,0 +1,11 @@
+$ minicomp aviso_numero_grande.mc
+Arquivo: aviso_numero_grande.mc
+Aviso na linha 5, coluna 18:
+  A constante 2147483648 é maior que o maior valor de int (2147483647).
+    5 |     int grande = 2147483648;
+      |                  ^~~~~~~~~~
+
+Resultado: programa sintaticamente correto (1 aviso).
+Funções reconhecidas (1):
+  linha   3: int main()
+[código de saída: 0]

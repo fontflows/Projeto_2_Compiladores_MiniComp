@@ -1,0 +1,56 @@
+$ minicomp recuperacao_varios_erros.mc
+Arquivo: recuperacao_varios_erros.mc
+Erro sintático na linha 5, coluna 5:
+  Token inesperado: ID ('x')
+  Esperado: ';' ou um operador
+  Dica: falta ';' no fim da linha 4, depois de '1'.
+    4 |     int x = 1
+      |              ^ falta ';'?
+    5 |     x = x + 1
+      |     ^
+
+Erro sintático na linha 6, coluna 5:
+  Token inesperado: PRINT ('print')
+  Esperado: ';' ou um operador
+  Dica: falta ';' no fim da linha 5, depois de '1'.
+    5 |     x = x + 1
+      |              ^ falta ';'?
+    6 |     print(x)
+      |     ^~~~~
+
+Erro sintático na linha 7, coluna 5:
+  Token inesperado: IF ('if')
+  Esperado: ';'
+  Dica: falta ';' no fim da linha 6, depois de ')'.
+    6 |     print(x)
+      |             ^ falta ';'?
+    7 |     if (x > 1) {
+      |     ^~
+
+Erro sintático na linha 9, coluna 5:
+  Token inesperado: '}'
+  Esperado: ';'
+  Dica: falta ';' no fim da linha 8, depois de ')'.
+    8 |         print(x)
+      |                 ^ falta ';'?
+    9 |     }
+      |     ^
+
+Erro sintático na linha 11, coluna 1:
+  Token inesperado: '}'
+  Esperado: '(', ';' ou um operador
+  Dica: falta ';' no fim da linha 10, depois de 'x'.
+    10 |     return x
+       |             ^ falta ';'?
+    11 | }
+       | ^
+
+Erro sintático na linha 14, coluna 15:
+  Token inesperado: ';'
+  Esperado: uma expressão
+  Dica: expressão incompleta: falta o operando à direita de '+'.
+    14 |     return a +;
+       |               ^
+
+Resultado: programa sintaticamente incorreto (6 erros).
+[código de saída: 1]

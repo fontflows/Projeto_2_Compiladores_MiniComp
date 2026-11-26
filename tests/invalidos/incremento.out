@@ -1,0 +1,10 @@
+$ minicomp incremento.mc
+Arquivo: incremento.mc
+Erro léxico na linha 3, coluna 6:
+  O operador '++' não existe no MiniComp.
+  Dica: use a atribuição 'x = x + 1;'.
+    3 |     i++;
+      |      ^~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

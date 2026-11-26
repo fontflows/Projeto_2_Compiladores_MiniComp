@@ -1,0 +1,11 @@
+$ minicomp chave_a_mais.mc
+Arquivo: chave_a_mais.mc
+Erro sintático na linha 4, coluna 1:
+  Token inesperado: '}'
+  Esperado: fim do arquivo ou 'int'
+  Dica: '}' sem '{' correspondente: há mais '}' do que '{' até aqui.
+    4 | }
+      | ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

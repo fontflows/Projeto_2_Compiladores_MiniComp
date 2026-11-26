@@ -1,0 +1,11 @@
+$ minicomp while_sem_chaves.mc
+Arquivo: while_sem_chaves.mc
+Erro sintático na linha 3, coluna 20:
+  Token inesperado: ID ('i')
+  Esperado: '{'
+  Dica: o corpo do 'while' precisa estar entre chaves: while (...) { ... }.
+    3 |     while (i < 10) i = i + 1;
+      |                    ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

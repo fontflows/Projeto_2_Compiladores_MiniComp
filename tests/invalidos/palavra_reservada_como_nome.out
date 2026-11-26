@@ -1,0 +1,11 @@
+$ minicomp palavra_reservada_como_nome.mc
+Arquivo: palavra_reservada_como_nome.mc
+Erro sintático na linha 2, coluna 9:
+  Token inesperado: WHILE ('while')
+  Esperado: um identificador
+  Dica: 'while' é palavra reservada e não pode ser usada como nome.
+    2 |     int while = 3;
+      |         ^~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

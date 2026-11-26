@@ -1,0 +1,11 @@
+$ minicomp comparacao_como_comando.mc
+Arquivo: comparacao_como_comando.mc
+Erro sintático na linha 3, coluna 7:
+  Token inesperado: '=='
+  Esperado: '(' ou '='
+  Dica: '==' compara valores; para atribuir use '='.
+    3 |     x == 2;
+      |       ^~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

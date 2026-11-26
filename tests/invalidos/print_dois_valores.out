@@ -1,0 +1,11 @@
+$ minicomp print_dois_valores.mc
+Arquivo: print_dois_valores.mc
+Erro sintático na linha 3, coluna 12:
+  Token inesperado: ','
+  Esperado: '(', ')' ou um operador
+  Dica: 'print' recebe uma única expressão; para mostrar vários valores use um 'print' para cada um.
+    3 |     print(a, 2);
+      |            ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

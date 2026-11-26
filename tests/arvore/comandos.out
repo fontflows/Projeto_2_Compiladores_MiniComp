@@ -1,0 +1,45 @@
+$ minicomp --arvore comandos.mc
+Arquivo: comandos.mc
+Resultado: programa sintaticamente correto.
+
+Árvore sintática:
+programa (1 função)
+└── função int f(int a, int b)  [linha 2]
+    └── bloco
+        ├── declaração int x
+        ├── declaração int y =
+        │   └── valor inicial: +
+        │       ├── a
+        │       └── 1
+        ├── atribuição x =
+        │   └── chamada f (2 argumentos)
+        │       ├── y
+        │       └── b
+        ├── if-else
+        │   ├── condição: >
+        │   │   ├── x
+        │   │   └── 0
+        │   ├── então: bloco
+        │   │   └── print
+        │   │       └── x
+        │   └── senão: if-else
+        │       ├── condição: <
+        │       │   ├── x
+        │       │   └── 0
+        │       ├── então: bloco
+        │       │   └── print
+        │       │       └── - (unário)
+        │       │           └── x
+        │       └── senão: bloco
+        │           └── bloco
+        │               └── chamada g()
+        ├── while
+        │   ├── condição: x
+        │   └── corpo: bloco
+        │       └── atribuição x =
+        │           └── -
+        │               ├── x
+        │               └── 1
+        └── return
+            └── x
+[código de saída: 0]

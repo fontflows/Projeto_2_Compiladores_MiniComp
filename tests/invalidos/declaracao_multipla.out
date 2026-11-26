@@ -1,0 +1,11 @@
+$ minicomp declaracao_multipla.mc
+Arquivo: declaracao_multipla.mc
+Erro sintático na linha 2, coluna 10:
+  Token inesperado: ','
+  Esperado: ';' ou '='
+  Dica: declare uma variável por vez: 'int a; int b;'.
+    2 |     int a, b;
+      |          ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

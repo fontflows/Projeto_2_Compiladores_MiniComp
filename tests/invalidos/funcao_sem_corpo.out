@@ -1,0 +1,11 @@
+$ minicomp funcao_sem_corpo.mc
+Arquivo: funcao_sem_corpo.mc
+Erro sintático na linha 1, coluna 23:
+  Token inesperado: ';'
+  Esperado: '{'
+  Dica: o MiniComp não tem protótipos: toda função precisa de um corpo '{ ... }'.
+    1 | int soma(int a, int b);
+      |                       ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

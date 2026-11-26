@@ -1,0 +1,11 @@
+$ minicomp else_sem_if.mc
+Arquivo: else_sem_if.mc
+Erro sintático na linha 4, coluna 5:
+  Token inesperado: ELSE ('else')
+  Esperado: '}' ou um comando
+  Dica: 'else' sem 'if' correspondente: o 'else' deve vir logo depois do bloco do 'if'.
+    4 |     else {
+      |     ^~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

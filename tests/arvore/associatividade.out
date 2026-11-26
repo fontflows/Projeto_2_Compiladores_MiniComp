@@ -1,0 +1,43 @@
+$ minicomp --arvore associatividade.mc
+Arquivo: associatividade.mc
+Resultado: programa sintaticamente correto.
+
+Árvore sintática:
+programa (1 função)
+└── função int main()  [linha 2]
+    └── bloco
+        ├── print
+        │   └── -
+        │       ├── -
+        │       │   ├── a
+        │       │   └── b
+        │       └── c
+        ├── print
+        │   └── /
+        │       ├── /
+        │       │   ├── a
+        │       │   └── b
+        │       └── c
+        ├── print
+        │   └── %
+        │       ├── /
+        │       │   ├── *
+        │       │   │   ├── a
+        │       │   │   └── b
+        │       │   └── c
+        │       └── d
+        ├── print
+        │   └── ||
+        │       ├── ||
+        │       │   ├── a
+        │       │   └── b
+        │       └── c
+        ├── print
+        │   └── !=
+        │       ├── ==
+        │       │   ├── a
+        │       │   └── b
+        │       └── c
+        └── return
+            └── 0
+[código de saída: 0]

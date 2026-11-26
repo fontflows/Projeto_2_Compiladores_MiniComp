@@ -1,0 +1,11 @@
+$ minicomp return_sem_valor.mc
+Arquivo: return_sem_valor.mc
+Erro sintático na linha 3, coluna 11:
+  Token inesperado: ';'
+  Esperado: uma expressão
+  Dica: 'return' precisa de uma expressão: toda função do MiniComp retorna um int.
+    3 |     return;
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

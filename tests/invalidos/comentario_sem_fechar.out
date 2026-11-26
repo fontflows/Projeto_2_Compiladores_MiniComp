@@ -1,0 +1,10 @@
+$ minicomp comentario_sem_fechar.mc
+Arquivo: comentario_sem_fechar.mc
+Erro léxico na linha 2, coluna 5:
+  Comentário de bloco aberto na linha 2 não foi fechado com '*/'.
+  Dica: feche o comentário com '*/' antes do fim do arquivo.
+    2 |     /* comentário que nunca termina
+      |     ^~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

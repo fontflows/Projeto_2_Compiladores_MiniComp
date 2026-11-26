@@ -1,0 +1,11 @@
+$ minicomp ponto_virgula_antes_do_else.mc
+Arquivo: ponto_virgula_antes_do_else.mc
+Erro sintático na linha 5, coluna 6:
+  Token inesperado: ';'
+  Esperado: 'else', '}' ou um comando
+  Dica: não se usa ';' depois de '}'.
+    5 |     };
+      |      ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

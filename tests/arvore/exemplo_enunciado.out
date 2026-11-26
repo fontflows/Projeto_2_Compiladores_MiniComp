@@ -1,0 +1,71 @@
+$ minicomp --arvore exemplo_enunciado.mc
+Arquivo: exemplo_enunciado.mc
+Resultado: programa sintaticamente correto.
+
+Árvore sintática:
+programa (4 funções)
+├── função int soma(int a, int b)  [linha 1]
+│   └── bloco
+│       └── return
+│           └── +
+│               ├── a
+│               └── b
+├── função int fatorial(int n)  [linha 5]
+│   └── bloco
+│       ├── declaração int resultado =
+│       │   └── valor inicial: 1
+│       ├── while
+│       │   ├── condição: >
+│       │   │   ├── n
+│       │   │   └── 1
+│       │   └── corpo: bloco
+│       │       ├── atribuição resultado =
+│       │       │   └── *
+│       │       │       ├── resultado
+│       │       │       └── n
+│       │       └── atribuição n =
+│       │           └── -
+│       │               ├── n
+│       │               └── 1
+│       └── return
+│           └── resultado
+├── função int maior(int x, int y)  [linha 16]
+│   └── bloco
+│       └── if-else
+│           ├── condição: >
+│           │   ├── x
+│           │   └── y
+│           ├── então: bloco
+│           │   └── return
+│           │       └── x
+│           └── senão: bloco
+│               └── return
+│                   └── y
+└── função int main()  [linha 24]
+    └── bloco
+        ├── declaração int a =
+        │   └── valor inicial: 5
+        ├── declaração int b =
+        │   └── valor inicial: 3
+        ├── declaração int resultado
+        ├── atribuição resultado =
+        │   └── chamada soma (2 argumentos)
+        │       ├── a
+        │       └── b
+        ├── print
+        │   └── resultado
+        ├── print
+        │   └── chamada fatorial (1 argumento)
+        │       └── a
+        ├── if
+        │   ├── condição: >
+        │   │   ├── a
+        │   │   └── b
+        │   └── então: bloco
+        │       └── print
+        │           └── chamada maior (2 argumentos)
+        │               ├── a
+        │               └── b
+        └── return
+            └── 0
+[código de saída: 0]

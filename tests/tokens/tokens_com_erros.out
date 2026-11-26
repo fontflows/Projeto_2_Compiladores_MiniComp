@@ -1,0 +1,72 @@
+$ minicomp --tokens tokens_com_erros.mc
+Arquivo: tokens_com_erros.mc
+Tokens:
+  LIN:COL   TOKEN          LEXEMA
+  1:1       INT            int
+  1:5       ID             main
+  1:9       ABRE_PAR       (
+  1:10      FECHA_PAR      )
+  1:12      ABRE_CHAVE     {
+  2:5       INT            int
+  2:9       ID             x
+  2:11      ATRIB          =
+  2:13      NUM            10
+  2:16      ERRO_LEXICO    @
+  2:18      NUM            3
+  2:19      PONTO_VIRGULA  ;
+  3:5       ID             x
+  3:6       ERRO_LEXICO    ++
+  3:8       PONTO_VIRGULA  ;
+  4:5       ID             y
+  4:7       ATRIB          =
+  4:9       ID             a
+  4:11      ERRO_LEXICO    &
+  4:13      ID             b
+  4:14      PONTO_VIRGULA  ;
+  5:5       PRINT          print
+  5:10      ABRE_PAR       (
+  5:11      ERRO_LEXICO    "texto"
+  5:18      FECHA_PAR      )
+  5:19      PONTO_VIRGULA  ;
+  6:5       INT            int
+  6:9       ERRO_LEXICO    ação
+  6:14      ATRIB          =
+  6:16      ERRO_LEXICO    12abc
+  6:21      PONTO_VIRGULA  ;
+  7:5       RETURN         return
+  7:12      NUM            0
+  7:13      PONTO_VIRGULA  ;
+  8:1       FECHA_CHAVE    }
+  (35 tokens)
+
+Erro léxico na linha 2, coluna 16:
+  Caractere inválido '@'.
+    2 |     int x = 10 @ 3;
+      |                ^
+
+Erro léxico na linha 3, coluna 6:
+  O operador '++' não existe no MiniComp.
+  Dica: use a atribuição 'x = x + 1;'.
+    3 |     x++;
+      |      ^~
+
+Erro léxico na linha 4, coluna 11:
+  O operador '&' não existe no MiniComp.
+  Dica: o E lógico é '&&'.
+    4 |     y = a & b;
+      |           ^
+
+Erro léxico na linha 5, coluna 11:
+  O MiniComp não tem strings.
+  Dica: print recebe uma expressão inteira, como em print(x + 1).
+    5 |     print("texto");
+      |           ^~~~~~~
+
+Erro léxico na linha 6, coluna 9:
+  Identificador inválido 'ação'.
+  Dica: identificadores só podem ter letras sem acento, dígitos e '_'.
+    6 |     int ação = 12abc;
+      |         ^~~~
+
+Resultado: programa sintaticamente incorreto (5 erros).
+[código de saída: 1]

@@ -1,0 +1,11 @@
+$ minicomp tipo_float.mc
+Arquivo: tipo_float.mc
+Erro sintático na linha 2, coluna 11:
+  Token inesperado: ID ('x')
+  Esperado: '(' ou '='
+  Dica: o MiniComp só tem o tipo 'int': variáveis, parâmetros e retornos são todos int.
+    2 |     float x = 1;
+      |           ^
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

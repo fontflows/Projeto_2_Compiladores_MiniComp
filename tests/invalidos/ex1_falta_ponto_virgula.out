@@ -1,0 +1,13 @@
+$ minicomp ex1_falta_ponto_virgula.mc
+Arquivo: ex1_falta_ponto_virgula.mc
+Erro sintático na linha 3, coluna 5:
+  Token inesperado: PRINT ('print')
+  Esperado: ';' ou um operador
+  Dica: falta ';' no fim da linha 2, depois de '10'.
+    2 |     int x = 10
+      |               ^ falta ';'?
+    3 |     print(x);
+      |     ^~~~~
+
+Resultado: programa sintaticamente incorreto (1 erro).
+[código de saída: 1]

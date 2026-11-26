@@ -1,0 +1,9 @@
+$ minicomp exemplo_enunciado.mc
+Arquivo: exemplo_enunciado.mc
+Resultado: programa sintaticamente correto.
+Funções reconhecidas (4):
+  linha   1: int soma(int a, int b)
+  linha   5: int fatorial(int n)
+  linha  16: int maior(int x, int y)
+  linha  24: int main()
+[código de saída: 0]
