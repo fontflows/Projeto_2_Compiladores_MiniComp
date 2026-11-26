@@ -1,0 +1,11 @@
+build/
+minicomp
+minicomp.exe
+quimica
+quimica.exe
+*.zip
+
+# Enunciado do trabalho (referência local, fora do repositório e do ZIP)
+Projeto Prático 2.pdf
+# Brasão usado só para gerar o relatorio.pdf
+image.png
